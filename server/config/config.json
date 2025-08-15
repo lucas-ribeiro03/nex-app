@@ -1,0 +1,24 @@
+{
+  "development": {
+    "username": "root",
+    "password": "fcBLM10.crF",
+    "database": "nex",
+    "host": "127.0.0.1",
+    "dialect": "mysql"
+  },
+  "test": {
+    "username": "root",
+    "password": null,
+    "database": "database_test",
+    "host": "127.0.0.1",
+    "dialect": "mysql"
+  },
+  "production": {
+    "username": "root",
+    "password": "IzYDWGKTuxqzqnMkVDcpUgtCTYLOvpcI",
+    "database": "railway",
+    "host": "interchange.proxy.rlwy.net",
+    "port": "44236",
+    "dialect": "mysql"
+  }
+}
